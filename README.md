@@ -13,6 +13,10 @@ opportunities where I can learn from real-world codebases.
 
 ## 📌 Featured projects
 
+- **[DSA Practice in C](https://github.com/onirjar-commits/dsa-practice-c)**
+  Data structures & algorithms in C — arrays, strings, linked lists,
+  stacks, queues, sorting, searching, and recursion, each with approach
+  and complexity notes.
 - **[E-Commerce Sales Data Analysis](https://github.com/onirjar-commits/E-Commerce-Sales-Data-Analysis)**
   Python project analysing e-commerce sales data — data cleaning, exploratory
   analysis, visualisations, and an interactive dashboard.
