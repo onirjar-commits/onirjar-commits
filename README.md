@@ -20,6 +20,9 @@ opportunities where I can learn from real-world codebases.
 - **[E-Commerce Sales Data Analysis](https://github.com/onirjar-commits/E-Commerce-Sales-Data-Analysis)**
   Python project analysing e-commerce sales data — data cleaning, exploratory
   analysis, visualisations, and an interactive dashboard.
+- **[Expense Tracker](https://github.com/onirjar-commits/expense-tracker)**
+  Command-line expense tracker in Python — category-wise tracking, monthly
+  reports with budget checks, JSON storage, and unit tests.
 - **[Pixathon](https://github.com/onirjar-commits/Pixathon)**
   Interactive web project built with HTML, CSS, and JavaScript.
 
