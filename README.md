@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Nirjar Oza 👋
 
-<!--
-**onirjar-commits/onirjar-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student and aspiring software developer based in Pune, India.
+I like building things end-to-end — from data analysis dashboards in Python
+to interactive web experiences — and I'm currently looking for internship
+opportunities where I can learn from real-world codebases.
 
-Here are some ideas to get you started:
+## 🛠️ Tech I work with
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Languages:** C, Python, JavaScript, HTML, CSS
+- **Data:** Pandas, NumPy, Matplotlib, Streamlit
+- **Tools:** Git, GitHub, VS Code
+
+## 📌 Featured projects
+
+- **[E-Commerce Sales Data Analysis](https://github.com/onirjar-commits/E-Commerce-Sales-Data-Analysis)**
+  Python project analysing e-commerce sales data — data cleaning, exploratory
+  analysis, visualisations, and an interactive dashboard.
+- **[Pixathon](https://github.com/onirjar-commits/Pixathon)**
+  Interactive web project built with HTML, CSS, and JavaScript.
+
+## 🌱 Currently
+
+- Strengthening data structures & algorithms
+- Exploring open-source contributions
+- Building small web projects on the side for local businesses
+
+## 📫 Reach me
+
+- Email: onirjar@gmail.com
+- Instagram: [@nirjarrrrr](https://instagram.com/nirjarrrrr)
